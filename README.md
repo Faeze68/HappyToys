@@ -141,5 +141,5 @@ Password hashing & security enhancements
 
 👩‍🎓 Author
 
-Faeze
+Roqia Alirezaei
 Computer Science Student
